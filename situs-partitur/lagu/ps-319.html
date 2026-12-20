@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Partitur</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="bar"><div class="bar-in">
+  <div class="top">
+    <a class="back" href="../index.html">Daftar lagu</a>
+    <h1 id="judul"></h1><span class="sub" id="sub"></span>
+  </div>
+  <div class="controls">
+    <select id="pilih" aria-label="Pilih audio"></select>
+    <audio id="audio" controls preload="metadata"></audio>
+  </div>
+</div></header>
+<main class="score"><a id="tautan" target="_blank" rel="noopener"><img id="gambar" alt=""></a></main>
+
+<!-- Untuk lagu baru: salin file ini, lalu ubah bagian di bawah saja. -->
+<script>
+window.SONG = {
+  title: "PS-319",
+  subtitle: "SATB",
+  image: "ps-319/ps-319.png",
+  audios: [
+    { label: "Semua suara", src: "ps-319/ps-319-all.mp3" },
+    { label: "Sopran",      src: "ps-319/ps-319-s.mp3" },
+    { label: "Alto",        src: "ps-319/ps-319-a.mp3" },
+    { label: "Tenor",       src: "ps-319/ps-319-t.mp3" },
+    { label: "Bas",         src: "ps-319/ps-319-b.mp3" }
+  ]
+};
+</script>
+<script src="../assets/player.js"></script>
+</body>
+</html>
